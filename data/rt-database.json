@@ -1,0 +1,1335 @@
+{
+  "profile": {
+    "rt": "02",
+    "rw": "02",
+    "kelurahan": "Gumelem Kulon",
+    "kecamatan": "Susukan",
+    "kota": "Kabupaten Banjarnegara",
+    "provinsi": "Jawa Tengah",
+    "kodePos": "53475",
+    "alamatSekretariat": "Desa Gumelem Kulon RT 02 / RW 02, Kec. Susukan, Kab. Banjarnegara",
+    "ketuaRt": "H. Budi Santoso, S.E.",
+    "sekretaris": "Ahmad Fauzi",
+    "bendahara": "Sri Wahyuni",
+    "teleponRt": "0812-8840-2310",
+    "emailRt": "sekretariat.rt02rw02@gumelemkulon.desa.id",
+    "nominalIuranWajib": 75000,
+    "periodeAktif": "2026",
+    "jenisWilayah": "Desa",
+    "sekretaris2": "Dedi Kurniawan",
+    "bendahara2": "Ratna Sari"
+  },
+  "households": [
+    {
+      "id": "kk-1",
+      "noKk": "3276051204800001",
+      "kepalaKeluarga": "H. Budi Santoso, S.E.",
+      "blokRumah": "Blok A1 / No. 01",
+      "alamatLengkap": "Jl. Merpati Raya Blok A1 No. 01",
+      "statusHunian": "Tetap",
+      "kategoriEkonomi": "Umum",
+      "noWa": "081288402310",
+      "tanggalMasuk": "2018-03-12",
+      "catatan": "Rumah Sekretariat RT 004"
+    },
+    {
+      "id": "kk-2",
+      "noKk": "3276052109840004",
+      "kepalaKeluarga": "Ahmad Fauzi",
+      "blokRumah": "Blok A1 / No. 04",
+      "alamatLengkap": "Jl. Merpati Raya Blok A1 No. 04",
+      "statusHunian": "Tetap",
+      "kategoriEkonomi": "Umum",
+      "noWa": "081310294455",
+      "tanggalMasuk": "2019-07-01",
+      "catatan": "Sekretaris RT"
+    },
+    {
+      "id": "kk-3",
+      "noKk": "3276050811790002",
+      "kepalaKeluarga": "Hendra Wijaya",
+      "blokRumah": "Blok A2 / No. 07",
+      "alamatLengkap": "Jl. Merpati Indah Blok A2 No. 07",
+      "statusHunian": "Tetap",
+      "kategoriEkonomi": "Umum",
+      "noWa": "085691234410",
+      "tanggalMasuk": "2017-11-20",
+      "catatan": ""
+    },
+    {
+      "id": "kk-4",
+      "noKk": "3276051506910008",
+      "kepalaKeluarga": "Dedi Kurniawan",
+      "blokRumah": "Blok B1 / No. 02",
+      "alamatLengkap": "Jl. Kenari Blok B1 No. 02",
+      "statusHunian": "Kontrak",
+      "kategoriEkonomi": "Umum",
+      "noWa": "087882341190",
+      "tanggalMasuk": "2025-02-10",
+      "catatan": "Kontrak tahunan hingga Feb 2027"
+    },
+    {
+      "id": "kk-5",
+      "noKk": "3276050304580003",
+      "kepalaKeluarga": "Siti Aminah",
+      "blokRumah": "Blok B1 / No. 09",
+      "alamatLengkap": "Jl. Kenari Blok B1 No. 09",
+      "statusHunian": "Tetap",
+      "kategoriEkonomi": "Lansia Rentan",
+      "noWa": "081299018822",
+      "tanggalMasuk": "2015-05-14",
+      "catatan": "Tinggal bersama cucu, prioritas bantuan sembako"
+    },
+    {
+      "id": "kk-6",
+      "noKk": "3276051908880005",
+      "kepalaKeluarga": "Rizky Pratama",
+      "blokRumah": "Blok B2 / No. 11",
+      "alamatLengkap": "Jl. Kenari Blok B2 No. 11",
+      "statusHunian": "Tetap",
+      "kategoriEkonomi": "Umum",
+      "noWa": "081908776543",
+      "tanggalMasuk": "2021-09-03",
+      "catatan": ""
+    },
+    {
+      "id": "kk-7",
+      "noKk": "3276052703820006",
+      "kepalaKeluarga": "Slamet Riyadi",
+      "blokRumah": "Blok C1 / No. 03",
+      "alamatLengkap": "Jl. Cendrawasih Blok C1 No. 03",
+      "statusHunian": "Tetap",
+      "kategoriEkonomi": "Penerima Bansos",
+      "noWa": "085211907731",
+      "tanggalMasuk": "2016-08-19",
+      "catatan": "Terdaftar PKH / BPNT"
+    },
+    {
+      "id": "kk-8",
+      "noKk": "3276051412950009",
+      "kepalaKeluarga": "Bagus Setiawan",
+      "blokRumah": "Blok C2 / No. 05",
+      "alamatLengkap": "Jl. Cendrawasih Blok C2 No. 05 (Kost Putra)",
+      "statusHunian": "Kost",
+      "kategoriEkonomi": "Umum",
+      "noWa": "081277653309",
+      "tanggalMasuk": "2026-04-01",
+      "catatan": "Penghuni kamar kost no. 2"
+    }
+  ],
+  "residents": [
+    {
+      "id": "w-1",
+      "householdId": "kk-1",
+      "nik": "3276051204800011",
+      "nama": "H. Budi Santoso, S.E.",
+      "jenisKelamin": "Laki-laki",
+      "tempatLahir": "Jakarta",
+      "tanggalLahir": "1978-04-12",
+      "hubunganKeluarga": "Kepala Keluarga",
+      "agama": "Islam",
+      "pendidikan": "S1",
+      "pekerjaan": "Pegawai Swasta",
+      "statusPerkawinan": "Kawin",
+      "ktpSesuaiDomisili": true,
+      "noHp": "081288402310"
+    },
+    {
+      "id": "w-2",
+      "householdId": "kk-1",
+      "nik": "3276055407820012",
+      "nama": "Hj. Ratna Dewi",
+      "jenisKelamin": "Perempuan",
+      "tempatLahir": "Bandung",
+      "tanggalLahir": "1982-07-14",
+      "hubunganKeluarga": "Istri",
+      "agama": "Islam",
+      "pendidikan": "S1",
+      "pekerjaan": "Guru",
+      "statusPerkawinan": "Kawin",
+      "ktpSesuaiDomisili": true,
+      "noHp": "081288402311"
+    },
+    {
+      "id": "w-3",
+      "householdId": "kk-1",
+      "nik": "3276051903060013",
+      "nama": "Naufal Hakim",
+      "jenisKelamin": "Laki-laki",
+      "tempatLahir": "Depok",
+      "tanggalLahir": "2006-03-19",
+      "hubunganKeluarga": "Anak",
+      "agama": "Islam",
+      "pendidikan": "SLTA",
+      "pekerjaan": "Mahasiswa",
+      "statusPerkawinan": "Belum Kawin",
+      "ktpSesuaiDomisili": true,
+      "noHp": "081288402399"
+    },
+    {
+      "id": "w-4",
+      "householdId": "kk-2",
+      "nik": "3276052109840021",
+      "nama": "Ahmad Fauzi",
+      "jenisKelamin": "Laki-laki",
+      "tempatLahir": "Bogor",
+      "tanggalLahir": "1984-09-21",
+      "hubunganKeluarga": "Kepala Keluarga",
+      "agama": "Islam",
+      "pendidikan": "D3",
+      "pekerjaan": "Wiraswasta",
+      "statusPerkawinan": "Kawin",
+      "ktpSesuaiDomisili": true,
+      "noHp": "081310294455"
+    },
+    {
+      "id": "w-5",
+      "householdId": "kk-2",
+      "nik": "3276056205870022",
+      "nama": "Sri Wahyuni",
+      "jenisKelamin": "Perempuan",
+      "tempatLahir": "Solo",
+      "tanggalLahir": "1987-05-22",
+      "hubunganKeluarga": "Istri",
+      "agama": "Islam",
+      "pendidikan": "S1",
+      "pekerjaan": "Akuntan",
+      "statusPerkawinan": "Kawin",
+      "ktpSesuaiDomisili": true,
+      "noHp": "081310294456"
+    },
+    {
+      "id": "w-6",
+      "householdId": "kk-3",
+      "nik": "3276050811790031",
+      "nama": "Hendra Wijaya",
+      "jenisKelamin": "Laki-laki",
+      "tempatLahir": "Semarang",
+      "tanggalLahir": "1979-11-08",
+      "hubunganKeluarga": "Kepala Keluarga",
+      "agama": "Kristen",
+      "pendidikan": "S1",
+      "pekerjaan": "Karyawan Swasta",
+      "statusPerkawinan": "Kawin",
+      "ktpSesuaiDomisili": true,
+      "noHp": "085691234410"
+    },
+    {
+      "id": "w-7",
+      "householdId": "kk-3",
+      "nik": "3276054502830032",
+      "nama": "Melani Putri",
+      "jenisKelamin": "Perempuan",
+      "tempatLahir": "Jakarta",
+      "tanggalLahir": "1983-02-05",
+      "hubunganKeluarga": "Istri",
+      "agama": "Kristen",
+      "pendidikan": "S1",
+      "pekerjaan": "Desainer Grafis",
+      "statusPerkawinan": "Kawin",
+      "ktpSesuaiDomisili": true,
+      "noHp": "085691234411"
+    },
+    {
+      "id": "w-8",
+      "householdId": "kk-4",
+      "nik": "3276051506910041",
+      "nama": "Dedi Kurniawan",
+      "jenisKelamin": "Laki-laki",
+      "tempatLahir": "Bekasi",
+      "tanggalLahir": "1991-06-15",
+      "hubunganKeluarga": "Kepala Keluarga",
+      "agama": "Islam",
+      "pendidikan": "SLTA",
+      "pekerjaan": "Teknisi Jaringan",
+      "statusPerkawinan": "Kawin",
+      "ktpSesuaiDomisili": false,
+      "noHp": "087882341190"
+    },
+    {
+      "id": "w-9",
+      "householdId": "kk-4",
+      "nik": "3276055108930042",
+      "nama": "Nadia Lestari",
+      "jenisKelamin": "Perempuan",
+      "tempatLahir": "Cirebon",
+      "tanggalLahir": "1993-08-11",
+      "hubunganKeluarga": "Istri",
+      "agama": "Islam",
+      "pendidikan": "D3",
+      "pekerjaan": "Mengurus Rumah Tangga",
+      "statusPerkawinan": "Kawin",
+      "ktpSesuaiDomisili": false,
+      "noHp": "087882341191"
+    },
+    {
+      "id": "w-10",
+      "householdId": "kk-5",
+      "nik": "3276054304580051",
+      "nama": "Siti Aminah",
+      "jenisKelamin": "Perempuan",
+      "tempatLahir": "Yogyakarta",
+      "tanggalLahir": "1958-04-03",
+      "hubunganKeluarga": "Kepala Keluarga",
+      "agama": "Islam",
+      "pendidikan": "SLTP",
+      "pekerjaan": "Pensiunan",
+      "statusPerkawinan": "Cerai Mati",
+      "ktpSesuaiDomisili": true,
+      "noHp": "081299018822"
+    },
+    {
+      "id": "w-11",
+      "householdId": "kk-5",
+      "nik": "3276052512090052",
+      "nama": "Raka Pratama",
+      "jenisKelamin": "Laki-laki",
+      "tempatLahir": "Depok",
+      "tanggalLahir": "2009-12-25",
+      "hubunganKeluarga": "Anak",
+      "agama": "Islam",
+      "pendidikan": "SLTP",
+      "pekerjaan": "Pelajar",
+      "statusPerkawinan": "Belum Kawin",
+      "ktpSesuaiDomisili": true,
+      "noHp": "-"
+    },
+    {
+      "id": "w-12",
+      "householdId": "kk-6",
+      "nik": "3276051908880061",
+      "nama": "Rizky Pratama",
+      "jenisKelamin": "Laki-laki",
+      "tempatLahir": "Jakarta",
+      "tanggalLahir": "1988-08-19",
+      "hubunganKeluarga": "Kepala Keluarga",
+      "agama": "Islam",
+      "pendidikan": "S1",
+      "pekerjaan": "Analis Data",
+      "statusPerkawinan": "Kawin",
+      "ktpSesuaiDomisili": true,
+      "noHp": "081908776543"
+    },
+    {
+      "id": "w-13",
+      "householdId": "kk-6",
+      "nik": "3276056601900062",
+      "nama": "Dina Mariana",
+      "jenisKelamin": "Perempuan",
+      "tempatLahir": "Tangerang",
+      "tanggalLahir": "1990-01-26",
+      "hubunganKeluarga": "Istri",
+      "agama": "Islam",
+      "pendidikan": "S1",
+      "pekerjaan": "Apoteker",
+      "statusPerkawinan": "Kawin",
+      "ktpSesuaiDomisili": true,
+      "noHp": "081908776544"
+    },
+    {
+      "id": "w-14",
+      "householdId": "kk-7",
+      "nik": "3276052703820071",
+      "nama": "Slamet Riyadi",
+      "jenisKelamin": "Laki-laki",
+      "tempatLahir": "Kebumen",
+      "tanggalLahir": "1982-03-27",
+      "hubunganKeluarga": "Kepala Keluarga",
+      "agama": "Islam",
+      "pendidikan": "SLTA",
+      "pekerjaan": "Pengemudi Ojek Online",
+      "statusPerkawinan": "Kawin",
+      "ktpSesuaiDomisili": true,
+      "noHp": "085211907731"
+    },
+    {
+      "id": "w-15",
+      "householdId": "kk-7",
+      "nik": "3276055910850072",
+      "nama": "Tuti Handayani",
+      "jenisKelamin": "Perempuan",
+      "tempatLahir": "Garut",
+      "tanggalLahir": "1985-10-19",
+      "hubunganKeluarga": "Istri",
+      "agama": "Islam",
+      "pendidikan": "SLTP",
+      "pekerjaan": "Pedagang Kue",
+      "statusPerkawinan": "Kawin",
+      "ktpSesuaiDomisili": true,
+      "noHp": "085211907732"
+    },
+    {
+      "id": "w-16",
+      "householdId": "kk-8",
+      "nik": "3374011412950081",
+      "nama": "Bagus Setiawan",
+      "jenisKelamin": "Laki-laki",
+      "tempatLahir": "Purwokerto",
+      "tanggalLahir": "1995-12-14",
+      "hubunganKeluarga": "Kepala Keluarga",
+      "agama": "Islam",
+      "pendidikan": "S1",
+      "pekerjaan": "Programmer",
+      "statusPerkawinan": "Belum Kawin",
+      "ktpSesuaiDomisili": false,
+      "noHp": "081277653309"
+    }
+  ],
+  "dues": [
+    {
+      "id": "due-kk-1-2026-9",
+      "householdId": "kk-1",
+      "tahun": 2026,
+      "bulan": 9,
+      "nominal": 75000,
+      "tanggalBayar": "2026-09-03",
+      "noKwitansi": "KW/RT04/2026/091",
+      "metode": "Transfer"
+    },
+    {
+      "id": "due-kk-1-2026-10",
+      "householdId": "kk-1",
+      "tahun": 2026,
+      "bulan": 10,
+      "nominal": 75000,
+      "tanggalBayar": "2026-10-03",
+      "noKwitansi": "KW/RT04/2026/101",
+      "metode": "Transfer"
+    },
+    {
+      "id": "due-kk-1-2026-11",
+      "householdId": "kk-1",
+      "tahun": 2026,
+      "bulan": 11,
+      "nominal": 75000,
+      "tanggalBayar": "2026-11-03",
+      "noKwitansi": "KW/RT04/2026/111",
+      "metode": "Transfer"
+    },
+    {
+      "id": "due-kk-1-2026-12",
+      "householdId": "kk-1",
+      "tahun": 2026,
+      "bulan": 12,
+      "nominal": 75000,
+      "tanggalBayar": "2026-12-03",
+      "noKwitansi": "KW/RT04/2026/121",
+      "metode": "Transfer"
+    },
+    {
+      "id": "due-kk-2-2026-9",
+      "householdId": "kk-2",
+      "tahun": 2026,
+      "bulan": 9,
+      "nominal": 75000,
+      "tanggalBayar": "2026-09-04",
+      "noKwitansi": "KW/RT04/2026/092",
+      "metode": "Tunai"
+    },
+    {
+      "id": "due-kk-2-2026-10",
+      "householdId": "kk-2",
+      "tahun": 2026,
+      "bulan": 10,
+      "nominal": 75000,
+      "tanggalBayar": "2026-10-04",
+      "noKwitansi": "KW/RT04/2026/102",
+      "metode": "Tunai"
+    },
+    {
+      "id": "due-kk-2-2026-11",
+      "householdId": "kk-2",
+      "tahun": 2026,
+      "bulan": 11,
+      "nominal": 75000,
+      "tanggalBayar": "2026-11-04",
+      "noKwitansi": "KW/RT04/2026/112",
+      "metode": "Tunai"
+    },
+    {
+      "id": "due-kk-2-2026-12",
+      "householdId": "kk-2",
+      "tahun": 2026,
+      "bulan": 12,
+      "nominal": 75000,
+      "tanggalBayar": "2026-12-04",
+      "noKwitansi": "KW/RT04/2026/122",
+      "metode": "Tunai"
+    },
+    {
+      "id": "due-kk-3-2026-9",
+      "householdId": "kk-3",
+      "tahun": 2026,
+      "bulan": 9,
+      "nominal": 75000,
+      "tanggalBayar": "2026-09-05",
+      "noKwitansi": "KW/RT04/2026/093",
+      "metode": "Transfer"
+    },
+    {
+      "id": "due-kk-3-2026-10",
+      "householdId": "kk-3",
+      "tahun": 2026,
+      "bulan": 10,
+      "nominal": 75000,
+      "tanggalBayar": "2026-10-05",
+      "noKwitansi": "KW/RT04/2026/103",
+      "metode": "Transfer"
+    },
+    {
+      "id": "due-kk-3-2026-11",
+      "householdId": "kk-3",
+      "tahun": 2026,
+      "bulan": 11,
+      "nominal": 75000,
+      "tanggalBayar": "2026-11-05",
+      "noKwitansi": "KW/RT04/2026/113",
+      "metode": "Transfer"
+    },
+    {
+      "id": "due-kk-3-2026-12",
+      "householdId": "kk-3",
+      "tahun": 2026,
+      "bulan": 12,
+      "nominal": 75000,
+      "tanggalBayar": "2026-12-05",
+      "noKwitansi": "KW/RT04/2026/123",
+      "metode": "Transfer"
+    },
+    {
+      "id": "due-kk-6-2026-9",
+      "householdId": "kk-6",
+      "tahun": 2026,
+      "bulan": 9,
+      "nominal": 75000,
+      "tanggalBayar": "2026-09-06",
+      "noKwitansi": "KW/RT04/2026/094",
+      "metode": "Tunai"
+    },
+    {
+      "id": "due-kk-6-2026-10",
+      "householdId": "kk-6",
+      "tahun": 2026,
+      "bulan": 10,
+      "nominal": 75000,
+      "tanggalBayar": "2026-10-06",
+      "noKwitansi": "KW/RT04/2026/104",
+      "metode": "Tunai"
+    },
+    {
+      "id": "due-kk-6-2026-11",
+      "householdId": "kk-6",
+      "tahun": 2026,
+      "bulan": 11,
+      "nominal": 75000,
+      "tanggalBayar": "2026-11-06",
+      "noKwitansi": "KW/RT04/2026/114",
+      "metode": "Tunai"
+    },
+    {
+      "id": "due-kk-6-2026-12",
+      "householdId": "kk-6",
+      "tahun": 2026,
+      "bulan": 12,
+      "nominal": 75000,
+      "tanggalBayar": "2026-12-06",
+      "noKwitansi": "KW/RT04/2026/124",
+      "metode": "Tunai"
+    },
+    {
+      "id": "due-kk-4-2026-9",
+      "householdId": "kk-4",
+      "tahun": 2026,
+      "bulan": 9,
+      "nominal": 75000,
+      "tanggalBayar": "2026-09-12",
+      "noKwitansi": "KW/RT04/2026/095",
+      "metode": "QRIS"
+    },
+    {
+      "id": "due-kk-4-2026-10",
+      "householdId": "kk-4",
+      "tahun": 2026,
+      "bulan": 10,
+      "nominal": 75000,
+      "tanggalBayar": "2026-10-12",
+      "noKwitansi": "KW/RT04/2026/105",
+      "metode": "QRIS"
+    },
+    {
+      "id": "due-kk-4-2026-11",
+      "householdId": "kk-4",
+      "tahun": 2026,
+      "bulan": 11,
+      "nominal": 75000,
+      "tanggalBayar": "2026-11-12",
+      "noKwitansi": "KW/RT04/2026/115",
+      "metode": "QRIS"
+    },
+    {
+      "id": "due-kk-7-2026-9",
+      "householdId": "kk-7",
+      "tahun": 2026,
+      "bulan": 9,
+      "nominal": 75000,
+      "tanggalBayar": "2026-09-18",
+      "noKwitansi": "KW/RT04/2026/097",
+      "metode": "Tunai"
+    },
+    {
+      "id": "due-kk-7-2026-10",
+      "householdId": "kk-7",
+      "tahun": 2026,
+      "bulan": 10,
+      "nominal": 75000,
+      "tanggalBayar": "2026-10-18",
+      "noKwitansi": "KW/RT04/2026/107",
+      "metode": "Tunai"
+    }
+  ],
+  "cashflow": [
+    {
+      "id": "kas-1",
+      "tanggal": "2026-09-01",
+      "jenis": "Pemasukan",
+      "kategori": "Saldo Awal",
+      "uraian": "Saldo Kas Akhir Agustus 2026 (Serah Terima Bendahara)",
+      "nominal": 4250000,
+      "penanggungJawab": "Sri Wahyuni"
+    },
+    {
+      "id": "kas-2",
+      "tanggal": "2026-09-15",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Warga",
+      "uraian": "Rekap Iuran Wajib Warga Bulan September 2026 (6 KK)",
+      "nominal": 450000,
+      "penanggungJawab": "Sri Wahyuni"
+    },
+    {
+      "id": "kas-3",
+      "tanggal": "2026-09-28",
+      "jenis": "Pengeluaran",
+      "kategori": "Keamanan & Kebersihan",
+      "uraian": "Honor Petugas Keamanan Malam & Angkut Sampah September",
+      "nominal": 1400000,
+      "penanggungJawab": "H. Budi Santoso, S.E."
+    },
+    {
+      "id": "kas-4",
+      "tanggal": "2026-10-12",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Warga",
+      "uraian": "Rekap Iuran Wajib Warga Bulan Oktober 2026 (6 KK)",
+      "nominal": 450000,
+      "penanggungJawab": "Sri Wahyuni"
+    },
+    {
+      "id": "kas-5",
+      "tanggal": "2026-10-18",
+      "jenis": "Pengeluaran",
+      "kategori": "Perbaikan Fasilitas",
+      "uraian": "Penggantian 3 Lampu PJU LED Gang Merpati & Kenari",
+      "nominal": 385000,
+      "penanggungJawab": "Ahmad Fauzi"
+    },
+    {
+      "id": "kas-6",
+      "tanggal": "2026-10-29",
+      "jenis": "Pengeluaran",
+      "kategori": "Keamanan & Kebersihan",
+      "uraian": "Honor Petugas Keamanan Malam & Angkut Sampah Oktober",
+      "nominal": 1400000,
+      "penanggungJawab": "H. Budi Santoso, S.E."
+    },
+    {
+      "id": "kas-7",
+      "tanggal": "2026-11-10",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Warga",
+      "uraian": "Rekap Iuran Wajib Warga Bulan November 2026 (5 KK)",
+      "nominal": 375000,
+      "penanggungJawab": "Sri Wahyuni"
+    },
+    {
+      "id": "kas-8",
+      "tanggal": "2026-11-16",
+      "jenis": "Pemasukan",
+      "kategori": "Donasi / Sumbangan",
+      "uraian": "Sumbangan Dana Sosial & Kerja Bakti dari Warga Blok A",
+      "nominal": 500000,
+      "penanggungJawab": "Sri Wahyuni"
+    },
+    {
+      "id": "kas-9",
+      "tanggal": "2026-11-22",
+      "jenis": "Pengeluaran",
+      "kategori": "Kegiatan Sosial",
+      "uraian": "Konsumsi Kerja Bakti Bersih Saluran Air & Fogging DBD",
+      "nominal": 320000,
+      "penanggungJawab": "Ahmad Fauzi"
+    },
+    {
+      "id": "kas-10",
+      "tanggal": "2026-11-29",
+      "jenis": "Pengeluaran",
+      "kategori": "Keamanan & Kebersihan",
+      "uraian": "Honor Petugas Keamanan Malam & Angkut Sampah November",
+      "nominal": 1400000,
+      "penanggungJawab": "H. Budi Santoso, S.E."
+    },
+    {
+      "id": "kas-11",
+      "tanggal": "2026-12-01",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Warga",
+      "uraian": "Iuran Wajib Bulan Desember 2026 (4 KK awal bulan)",
+      "nominal": 300000,
+      "penanggungJawab": "Sri Wahyuni"
+    }
+  ],
+  "letters": [
+    {
+      "id": "srt-1",
+      "nomorSurat": "041/SP-RT04/XI/2026",
+      "tanggalSurat": "2026-11-24",
+      "jenisSurat": "Pengantar KTP / KK",
+      "residentId": "w-3",
+      "namaPemohon": "Naufal Hakim",
+      "nikPemohon": "3276051903060013",
+      "tempatTanggalLahir": "Depok, 19 Maret 2006",
+      "jenisKelamin": "Laki-laki",
+      "agama": "Islam",
+      "pekerjaan": "Mahasiswa",
+      "alamatPemohon": "Jl. Merpati Raya Blok A1 No. 01, RT 004 / RW 005",
+      "keperluan": "Pengurusan perpanjangan/pembaruan KTP elektronik di Kelurahan Sukamaju",
+      "status": "Selesai",
+      "catatanPakRt": "Berkas lengkap, sudah diambil pemohon."
+    },
+    {
+      "id": "srt-2",
+      "nomorSurat": "042/SP-RT04/XI/2026",
+      "tanggalSurat": "2026-11-28",
+      "jenisSurat": "Keterangan Domisili",
+      "residentId": "w-8",
+      "namaPemohon": "Dedi Kurniawan",
+      "nikPemohon": "3276051506910041",
+      "tempatTanggalLahir": "Bekasi, 15 Juni 1991",
+      "jenisKelamin": "Laki-laki",
+      "agama": "Islam",
+      "pekerjaan": "Teknisi Jaringan",
+      "alamatPemohon": "Jl. Kenari Blok B1 No. 02, RT 004 / RW 005",
+      "keperluan": "Surat keterangan domisili tempat tinggal untuk administrasi perbankan",
+      "status": "Disetujui",
+      "catatanPakRt": "Sudah ditandatangani, siap diambil di rumah Pak RT."
+    },
+    {
+      "id": "srt-3",
+      "nomorSurat": "043/SP-RT04/XII/2026",
+      "tanggalSurat": "2026-12-01",
+      "jenisSurat": "Keterangan Tidak Mampu (SKTM)",
+      "residentId": "w-14",
+      "namaPemohon": "Slamet Riyadi",
+      "nikPemohon": "3276052703820071",
+      "tempatTanggalLahir": "Kebumen, 27 Maret 1982",
+      "jenisKelamin": "Laki-laki",
+      "agama": "Islam",
+      "pekerjaan": "Pengemudi Ojek Online",
+      "alamatPemohon": "Jl. Cendrawasih Blok C1 No. 03, RT 004 / RW 005",
+      "keperluan": "Pengajuan keringanan biaya pendidikan anak di SMP Negeri",
+      "status": "Menunggu",
+      "catatanPakRt": "Verifikasi berkas KK asli sebelum cetak."
+    }
+  ],
+  "complaints": [
+    {
+      "id": "adu-1",
+      "tanggalLapor": "2026-11-29",
+      "pelapor": "Melani Putri",
+      "blokRumah": "Blok A2 / No. 07",
+      "kategori": "Infrastruktur",
+      "judul": "Lampu PJU pertigaan Blok A2 berkedip dan mati saat hujan",
+      "deskripsi": "Lampu jalan di sudut pertigaan Blok A2 menuju Blok B1 sering padam ketika hujan deras, membuat jalan gelap saat malam.",
+      "prioritas": "Tinggi",
+      "status": "Diproses",
+      "tindakLanjut": "Sudah dicek oleh Pak Ahmad Fauzi, kabel sambungan akan diganti hari Sabtu."
+    },
+    {
+      "id": "adu-2",
+      "tanggalLapor": "2026-11-30",
+      "pelapor": "Rizky Pratama",
+      "blokRumah": "Blok B2 / No. 11",
+      "kategori": "Kebersihan",
+      "judul": "Saluran got depan Blok B2 mulai tersumbat daun dan plastik",
+      "deskripsi": "Menjelang musim hujan, air di selokan agak menggenang dan lambat mengalir ke saluran utama.",
+      "prioritas": "Sedang",
+      "status": "Baru",
+      "tindakLanjut": "Akan dimasukkan sebagai titik fokus kerja bakti Minggu pagi."
+    },
+    {
+      "id": "adu-3",
+      "tanggalLapor": "2026-11-20",
+      "pelapor": "Hendra Wijaya",
+      "blokRumah": "Blok A2 / No. 07",
+      "kategori": "Keamanan",
+      "judul": "Portal gerbang belakang berbunyi keras dan kunci gembok macet",
+      "deskripsi": "Gembok portal sisi timur macet saat petugas ronda hendak menutup pukul 23.00.",
+      "prioritas": "Sedang",
+      "status": "Selesai",
+      "tindakLanjut": "Gembok baru sudah dipasang dan engsel portal sudah diberi pelumas."
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-1",
+      "tanggal": "2026-12-06",
+      "waktu": "07:00 - 10:00 WIB",
+      "judul": "Kerja Bakti Pembersihan Saluran Air & Pangkas Pohon",
+      "jenis": "Kerja Bakti",
+      "lokasi": "Sepanjang Jl. Merpati & Saluran Blok B",
+      "penanggungJawab": "H. Budi Santoso & Sie Kebersihan",
+      "isiPengumuman": "Dimohon kehadiran Bapak/Ibu warga RT 004 untuk kerja bakti bersih saluran air antisipasi banjir musim hujan. Disediakan konsumsi ringan di Balai Warga.",
+      "status": "Terjadwal"
+    },
+    {
+      "id": "evt-2",
+      "tanggal": "2026-12-12",
+      "waktu": "19:30 - 21:30 WIB",
+      "judul": "Rapat Rutin Warga & Laporan Keuangan Akhir Tahun 2026",
+      "jenis": "Rapat Warga",
+      "lokasi": "Balai Warga RT 004 / RW 005",
+      "penanggungJawab": "Pengurus RT 004",
+      "isiPengumuman": "Mengundang seluruh Kepala Keluarga RT 004 untuk menghadiri rapat evaluasi kas RT tahun 2026, pembahasan jadwal ronda, serta rencana program lingkungan 2027.",
+      "status": "Terjadwal"
+    },
+    {
+      "id": "evt-3",
+      "tanggal": "2026-12-15",
+      "waktu": "08:30 - 11:30 WIB",
+      "judul": "Posyandu Balita & Pemeriksaan Kesehatan Lansia",
+      "jenis": "Posyandu",
+      "lokasi": "Balai Warga RT 004",
+      "penanggungJawab": "Kader PKK & Ibu Ratna Dewi",
+      "isiPengumuman": "Pelayanan timbang balita, vitamin, serta cek tensi & gula darah gratis bagi warga lansia RT 004.",
+      "status": "Terjadwal"
+    }
+  ],
+  "ronda": [
+    {
+      "hari": "Senin",
+      "koordinator": "H. Budi Santoso",
+      "anggota": [
+        "H. Budi Santoso",
+        "Naufal Hakim",
+        "Bagus Setiawan"
+      ],
+      "jamMulai": "22:00",
+      "jamSelesai": "04:00",
+      "catatanPos": "Cek kunci portal timur pukul 23:00 WIB."
+    },
+    {
+      "hari": "Selasa",
+      "koordinator": "Ahmad Fauzi",
+      "anggota": [
+        "Ahmad Fauzi",
+        "Dedi Kurniawan",
+        "Raka Pratama"
+      ],
+      "jamMulai": "22:00",
+      "jamSelesai": "04:00",
+      "catatanPos": "Patroli blok A dan B tiap 2 jam."
+    },
+    {
+      "hari": "Rabu",
+      "koordinator": "Hendra Wijaya",
+      "anggota": [
+        "Hendra Wijaya",
+        "Rizky Pratama"
+      ],
+      "jamMulai": "22:00",
+      "jamSelesai": "04:00",
+      "catatanPos": "Pantau area parkir motor depan kost Blok C2."
+    },
+    {
+      "hari": "Kamis",
+      "koordinator": "Slamet Riyadi",
+      "anggota": [
+        "Slamet Riyadi",
+        "Dedi Kurniawan"
+      ],
+      "jamMulai": "22:00",
+      "jamSelesai": "04:00",
+      "catatanPos": "Koordinasi dengan satpam RW di pos utama."
+    },
+    {
+      "hari": "Jumat",
+      "koordinator": "Rizky Pratama",
+      "anggota": [
+        "Rizky Pratama",
+        "Bagus Setiawan",
+        "Ahmad Fauzi"
+      ],
+      "jamMulai": "22:30",
+      "jamSelesai": "04:30",
+      "catatanPos": "Jumat malam patroli keliling blok C."
+    },
+    {
+      "hari": "Sabtu",
+      "koordinator": "Hendra Wijaya",
+      "anggota": [
+        "Hendra Wijaya",
+        "H. Budi Santoso",
+        "Slamet Riyadi"
+      ],
+      "jamMulai": "23:00",
+      "jamSelesai": "05:00",
+      "catatanPos": "Jam tutup portal akhir pekan pukul 23:30 WIB."
+    },
+    {
+      "hari": "Minggu",
+      "koordinator": "Dedi Kurniawan",
+      "anggota": [
+        "Dedi Kurniawan",
+        "Naufal Hakim"
+      ],
+      "jamMulai": "22:00",
+      "jamSelesai": "04:00",
+      "catatanPos": "Pastikan lampu PJU menyala normal."
+    }
+  ],
+  "inventory": [
+    {
+      "id": "inv-1",
+      "kodeBarang": "RT04-TND-01",
+      "namaBarang": "Tenda Terop Lipat 4x6 Meter",
+      "kategori": "Tenda & Kursi",
+      "jumlahTotal": 2,
+      "jumlahTersedia": 2,
+      "kondisi": "Baik",
+      "lokasiSimpan": "Gudang Balai Warga"
+    },
+    {
+      "id": "inv-2",
+      "kodeBarang": "RT04-KRS-02",
+      "namaBarang": "Kursi Plastik Napolly Putih",
+      "kategori": "Tenda & Kursi",
+      "jumlahTotal": 60,
+      "jumlahTersedia": 40,
+      "kondisi": "Baik",
+      "lokasiSimpan": "Gudang Balai Warga"
+    },
+    {
+      "id": "inv-3",
+      "kodeBarang": "RT04-AUD-03",
+      "namaBarang": "Sound System Portable + 2 Mic Wireless",
+      "kategori": "Audio & Elektronik",
+      "jumlahTotal": 1,
+      "jumlahTersedia": 1,
+      "kondisi": "Baik",
+      "lokasiSimpan": "Sekretariat RT (Blok A1/01)"
+    },
+    {
+      "id": "inv-4",
+      "kodeBarang": "RT04-KBR-04",
+      "namaBarang": "Gerobak Sampah Roda Tiga",
+      "kategori": "Kebersihan",
+      "jumlahTotal": 2,
+      "jumlahTersedia": 2,
+      "kondisi": "Baik",
+      "lokasiSimpan": "Pos Keamanan RT 004"
+    },
+    {
+      "id": "inv-5",
+      "kodeBarang": "RT04-KMN-05",
+      "namaBarang": "Handy Talky (HT) Patroli Ronda",
+      "kategori": "Keamanan",
+      "jumlahTotal": 4,
+      "jumlahTersedia": 4,
+      "kondisi": "Perlu Perbaikan",
+      "lokasiSimpan": "Pos Ronda RT 004"
+    }
+  ],
+  "loans": [
+    {
+      "id": "pjm-1",
+      "itemId": "inv-2",
+      "namaBarang": "Kursi Plastik Napolly Putih",
+      "peminjam": "Hendra Wijaya",
+      "blokRumah": "Blok A2 / No. 07",
+      "jumlah": 20,
+      "tanggalPinjam": "2026-11-30",
+      "tanggalKembaliRencana": "2026-12-03",
+      "keperluan": "Acara syukuran keluarga",
+      "status": "Dipinjam"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "ktk-1",
+      "namaLayanan": "Bhabinkamtibmas Desa Gumelem Kulon",
+      "kategori": "Keamanan",
+      "namaPetugas": "Aiptu Agus Supriyanto",
+      "nomorTelepon": "0812-9400-1180",
+      "keterangan": "Koordinasi keamanan lingkungan & laporan kejadian darurat"
+    },
+    {
+      "id": "ktk-2",
+      "namaLayanan": "Babinsa Koramil Susukan",
+      "kategori": "Keamanan",
+      "namaPetugas": "Serda Teguh Prasetyo",
+      "nomorTelepon": "0813-8112-4490",
+      "keterangan": "Pendampingan wilayah & penanganan bencana"
+    },
+    {
+      "id": "ktk-3",
+      "namaLayanan": "Puskesmas Susukan / Ambulans Siaga",
+      "kategori": "Kesehatan",
+      "namaPetugas": "IGD Puskesmas 24 Jam",
+      "nomorTelepon": "(0286) 591-118",
+      "keterangan": "Layanan medis darurat & rujukan ambulans warga"
+    },
+    {
+      "id": "ktk-4",
+      "namaLayanan": "Pemadam Kebakaran Kab. Banjarnegara",
+      "kategori": "Kebakaran & Bencana",
+      "namaPetugas": "Pos Damkar Banjarnegara",
+      "nomorTelepon": "(0286) 591-113 / 112",
+      "keterangan": "Penanganan kebakaran, pohon tumbang, dan evakuasi hewan liar"
+    },
+    {
+      "id": "ktk-5",
+      "namaLayanan": "Ketua RW 02 Gumelem Kulon",
+      "kategori": "Pemerintahan",
+      "namaPetugas": "Drs. H. Mulyadi",
+      "nomorTelepon": "0811-9023-551",
+      "keterangan": "Koordinasi surat pengantar tingkat RW & rapat desa"
+    },
+    {
+      "id": "ktk-6",
+      "namaLayanan": "Gangguan Listrik PLN (Call Center)",
+      "kategori": "Utilitas",
+      "namaPetugas": "PLN ULP Banjarnegara",
+      "nomorTelepon": "123 / (0286) 123",
+      "keterangan": "Laporan tiang listrik bermasalah atau padam massal"
+    }
+  ],
+  "arisan": {
+    "groups": [
+      {
+        "id": "ars-pkk",
+        "nama": "Arisan PKK & Ibu-Ibu RT 02",
+        "jadwal": "Minggu ke-2 setiap bulan · Pukul 10.00 WIB",
+        "lokasi": "Rumah Ibu Ketua RT / Bergilir",
+        "sistemSetoran": "Bebas",
+        "nominalIuran": 0,
+        "kasPotongan": 0,
+        "putaranSaatIni": 3,
+        "tanggalKocokanBerikutnya": "2026-12-13",
+        "koordinator": "Ibu Sri Wahyuni",
+        "status": "Aktif"
+      },
+      {
+        "id": "ars-bpk",
+        "nama": "Arisan Guyub Bapak-Bapak RT 02",
+        "jadwal": "Sabtu Malam ke-4 setiap bulan · Pukul 20.00 WIB",
+        "lokasi": "Pos Kamling / Balai RT 02",
+        "sistemSetoran": "Tetap",
+        "nominalIuran": 50000,
+        "kasPotongan": 25000,
+        "putaranSaatIni": 2,
+        "tanggalKocokanBerikutnya": "2026-12-26",
+        "koordinator": "Bpk. Ahmad Fauzi",
+        "status": "Aktif"
+      }
+    ],
+    "roundRecipients": [
+      {
+        "groupId": "ars-pkk",
+        "putaran": 1,
+        "memberId": "am-1"
+      },
+      {
+        "groupId": "ars-pkk",
+        "putaran": 2,
+        "memberId": "am-2"
+      },
+      {
+        "groupId": "ars-pkk",
+        "putaran": 3,
+        "memberId": "am-3"
+      },
+      {
+        "groupId": "ars-bpk",
+        "putaran": 1,
+        "memberId": "am-7"
+      }
+    ],
+    "members": [
+      {
+        "id": "am-1",
+        "groupId": "ars-pkk",
+        "nama": "Ibu Hj. Siti Rahmawati",
+        "blokRumah": "Blok A1 / No. 01",
+        "noUndian": 1,
+        "sudahMenang": true,
+        "menangPutaran": 1,
+        "tanggalMenang": "2026-10-11"
+      },
+      {
+        "id": "am-2",
+        "groupId": "ars-pkk",
+        "nama": "Ibu Sri Wahyuni",
+        "blokRumah": "Blok A2 / No. 02",
+        "noUndian": 2,
+        "sudahMenang": true,
+        "menangPutaran": 2,
+        "tanggalMenang": "2026-11-08"
+      },
+      {
+        "id": "am-3",
+        "groupId": "ars-pkk",
+        "nama": "Ibu Nurul Hidayah",
+        "blokRumah": "Blok A1 / No. 04",
+        "noUndian": 3,
+        "sudahMenang": false
+      },
+      {
+        "id": "am-4",
+        "groupId": "ars-pkk",
+        "nama": "Ibu Ratna Dewi",
+        "blokRumah": "Blok B1 / No. 03",
+        "noUndian": 4,
+        "sudahMenang": false
+      },
+      {
+        "id": "am-5",
+        "groupId": "ars-pkk",
+        "nama": "Ibu Rina Kusuma",
+        "blokRumah": "Blok B2 / No. 05",
+        "noUndian": 5,
+        "sudahMenang": false
+      },
+      {
+        "id": "am-6",
+        "groupId": "ars-pkk",
+        "nama": "Ibu Endang Lestari",
+        "blokRumah": "Blok C1 / No. 02",
+        "noUndian": 6,
+        "sudahMenang": false
+      },
+      {
+        "id": "am-7",
+        "groupId": "ars-bpk",
+        "nama": "H. Budi Santoso, S.E.",
+        "blokRumah": "Blok A1 / No. 01",
+        "noUndian": 1,
+        "sudahMenang": true,
+        "menangPutaran": 1,
+        "tanggalMenang": "2026-11-28"
+      },
+      {
+        "id": "am-8",
+        "groupId": "ars-bpk",
+        "nama": "Ahmad Fauzi",
+        "blokRumah": "Blok A1 / No. 04",
+        "noUndian": 2,
+        "sudahMenang": false
+      },
+      {
+        "id": "am-9",
+        "groupId": "ars-bpk",
+        "nama": "Hendra Wijaya",
+        "blokRumah": "Blok B1 / No. 03",
+        "noUndian": 3,
+        "sudahMenang": false
+      },
+      {
+        "id": "am-10",
+        "groupId": "ars-bpk",
+        "nama": "Dedi Kurniawan",
+        "blokRumah": "Blok B2 / No. 05",
+        "noUndian": 4,
+        "sudahMenang": false
+      }
+    ],
+    "payments": [
+      {
+        "id": "ap-pkk-1-2",
+        "groupId": "ars-pkk",
+        "memberId": "am-2",
+        "penerimaMemberId": "am-1",
+        "putaran": 1,
+        "nominal": 50000,
+        "tanggalBayar": "2026-10-11",
+        "metode": "Tunai",
+        "catatan": "Setoran awal untuk Ibu Hj. Siti"
+      },
+      {
+        "id": "ap-pkk-1-3",
+        "groupId": "ars-pkk",
+        "memberId": "am-3",
+        "penerimaMemberId": "am-1",
+        "putaran": 1,
+        "nominal": 100000,
+        "tanggalBayar": "2026-10-11",
+        "metode": "Transfer",
+        "catatan": "Setoran awal untuk Ibu Hj. Siti"
+      },
+      {
+        "id": "ap-pkk-1-4",
+        "groupId": "ars-pkk",
+        "memberId": "am-4",
+        "penerimaMemberId": "am-1",
+        "putaran": 1,
+        "nominal": 30000,
+        "tanggalBayar": "2026-10-11",
+        "metode": "Tunai"
+      },
+      {
+        "id": "ap-pkk-1-5",
+        "groupId": "ars-pkk",
+        "memberId": "am-5",
+        "penerimaMemberId": "am-1",
+        "putaran": 1,
+        "nominal": 50000,
+        "tanggalBayar": "2026-10-11",
+        "metode": "Tunai"
+      },
+      {
+        "id": "ap-pkk-1-6",
+        "groupId": "ars-pkk",
+        "memberId": "am-6",
+        "penerimaMemberId": "am-1",
+        "putaran": 1,
+        "nominal": 25000,
+        "tanggalBayar": "2026-10-11",
+        "metode": "Tunai"
+      },
+      {
+        "id": "ap-pkk-2-1",
+        "groupId": "ars-pkk",
+        "memberId": "am-1",
+        "penerimaMemberId": "am-2",
+        "putaran": 2,
+        "nominal": 50000,
+        "tanggalBayar": "2026-11-08",
+        "metode": "Tunai",
+        "catatan": "Mengembalikan setoran Putaran #1"
+      },
+      {
+        "id": "ap-pkk-2-3",
+        "groupId": "ars-pkk",
+        "memberId": "am-3",
+        "penerimaMemberId": "am-2",
+        "putaran": 2,
+        "nominal": 75000,
+        "tanggalBayar": "2026-11-08",
+        "metode": "Transfer"
+      },
+      {
+        "id": "ap-pkk-2-4",
+        "groupId": "ars-pkk",
+        "memberId": "am-4",
+        "penerimaMemberId": "am-2",
+        "putaran": 2,
+        "nominal": 50000,
+        "tanggalBayar": "2026-11-08",
+        "metode": "Tunai"
+      },
+      {
+        "id": "ap-pkk-2-5",
+        "groupId": "ars-pkk",
+        "memberId": "am-5",
+        "penerimaMemberId": "am-2",
+        "putaran": 2,
+        "nominal": 30000,
+        "tanggalBayar": "2026-11-08",
+        "metode": "Tunai"
+      },
+      {
+        "id": "ap-pkk-2-6",
+        "groupId": "ars-pkk",
+        "memberId": "am-6",
+        "penerimaMemberId": "am-2",
+        "putaran": 2,
+        "nominal": 40000,
+        "tanggalBayar": "2026-11-08",
+        "metode": "Tunai"
+      },
+      {
+        "id": "ap-pkk-3-1",
+        "groupId": "ars-pkk",
+        "memberId": "am-1",
+        "penerimaMemberId": "am-3",
+        "putaran": 3,
+        "nominal": 100000,
+        "tanggalBayar": "2026-12-01",
+        "metode": "Transfer",
+        "catatan": "Mengembalikan setoran Putaran #1"
+      },
+      {
+        "id": "ap-pkk-3-4",
+        "groupId": "ars-pkk",
+        "memberId": "am-4",
+        "penerimaMemberId": "am-3",
+        "putaran": 3,
+        "nominal": 50000,
+        "tanggalBayar": "2026-12-01",
+        "metode": "Tunai"
+      },
+      {
+        "id": "ap-5",
+        "groupId": "ars-bpk",
+        "memberId": "am-7",
+        "putaran": 2,
+        "nominal": 50000,
+        "tanggalBayar": "2026-12-01",
+        "metode": "Tunai"
+      },
+      {
+        "id": "ap-6",
+        "groupId": "ars-bpk",
+        "memberId": "am-8",
+        "putaran": 2,
+        "nominal": 50000,
+        "tanggalBayar": "2026-12-01",
+        "metode": "QRIS"
+      }
+    ],
+    "draws": [
+      {
+        "id": "ad-1",
+        "groupId": "ars-pkk",
+        "putaran": 1,
+        "memberId": "am-1",
+        "namaPemenang": "Ibu Hj. Siti Rahmawati",
+        "blokRumah": "Blok A1 / No. 01",
+        "nominalDiterima": 255000,
+        "tanggalUndi": "2026-10-11",
+        "catatan": "Total setoran bebas terkumpul dari 5 anggota"
+      },
+      {
+        "id": "ad-2",
+        "groupId": "ars-pkk",
+        "putaran": 2,
+        "memberId": "am-2",
+        "namaPemenang": "Ibu Sri Wahyuni",
+        "blokRumah": "Blok A2 / No. 02",
+        "nominalDiterima": 245000,
+        "tanggalUndi": "2026-11-08",
+        "catatan": "Ibu Siti mengembalikan Rp50.000 + setoran 4 anggota lainnya"
+      },
+      {
+        "id": "ad-3",
+        "groupId": "ars-bpk",
+        "putaran": 1,
+        "memberId": "am-7",
+        "namaPemenang": "H. Budi Santoso, S.E.",
+        "blokRumah": "Blok A1 / No. 01",
+        "nominalDiterima": 175000,
+        "tanggalUndi": "2026-11-28",
+        "catatan": "Potongan kas ronda Rp25.000"
+      }
+    ]
+  }
+}

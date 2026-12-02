@@ -1,0 +1,6 @@
+{
+  "name": "BalaiRT — Sistem Administrasi & Layanan Warga RT",
+  "description": "Aplikasi lengkap untuk Pak RT mengelola data warga dan KK, iuran bulanan, buku kas RT, surat pengantar resmi siap cetak, aduan warga, jadwal ronda, pengumuman WhatsApp, dan inventaris aset lingkungan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
